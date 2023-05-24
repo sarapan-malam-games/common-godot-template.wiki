@@ -2,7 +2,7 @@
 - `snake_case` digunakan untuk nama file dan folder.
 - `PascalCase` digunakan untuk nama node.
 
-## Struktur Proyek
+## Project structure
 
 * `asset_sources/` Folder ini berisi sumber daya asli yang digunakan dalam proyek Anda sebelum diedit atau diubah menjadi format yang dapat digunakan oleh Godot Engine. Ini membantu memisahkan sumber daya yang akan diedit dari file yang siap untuk digunakan dalam permainan.
 
